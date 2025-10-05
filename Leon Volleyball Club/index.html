@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Леон Волейболын Клуб - Нүүр хуудас</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icon-css/6.6.6/css/flag-icons.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/languages.js" defer></script>
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="Leon Volleyball Club Logo.jpg" alt="Leon Volleyball Club Logo">
+                <span>Leon Volleyball Club</span>
+            </a>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#about" data-i18n="nav.about">Бидний тухай</a></li>
+                <li><a href="#players" data-i18n="nav.team">Шигшээ баг</a></li>
+                <li><a href="#calendar" data-i18n="nav.schedule">Бүртгэл</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">Холбоо барих</a></li>
+                <li class="language-selector">
+                    <button class="language-trigger" aria-label="Change language">
+                        <span class="fi fi-mn"></span>
+                        <span class="language-text" data-i18n="language">Хэл сонгох</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="language-dropdown">
+                        <button class="language-option" data-lang="mn">
+                            <span class="fi fi-mn"></span>
+                            <span>Монгол</span>
+                        </button>
+                        <button class="language-option" data-lang="en">
+                            <span class="fi fi-gb"></span>
+                            <span>English</span>
+                        </button>
+                        <button class="language-option" data-lang="de">
+                            <span class="fi fi-de"></span>
+                            <span>Deutsch</span>
+                        </button>
+                        <button class="language-option" data-lang="ru">
+                            <span class="fi fi-ru"></span>
+                            <span>Русский</span>
+                        </button>
+                        <button class="language-option" data-lang="zh">
+                            <span class="fi fi-cn"></span>
+                            <span>中文</span>
+                        </button>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+ 
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="welcome-text" data-i18n="hero.welcome">Монголын #1 волейболын клуб</span>
+                    <h1 data-i18n="hero.title">Leon Volleyball Club</h1>
+                    <div class="divider"></div>
+                    <p class="slogan" data-i18n="hero.slogan">Нэг баг нэг амжилт</p>
+                    <div class="hero-buttons">
+                        <a href="#classes" class="btn btn-primary" data-i18n="hero.cta1">Сургалтанд бүртгүүлэх</a>
+                        <a href="#about" class="btn btn-outline" data-i18n="hero.cta2">Дэлгэрэнгүй мэдээлэл</a>
+                    </div>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label" data-i18n="hero.stats.years">Жилийн туршлага</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">6000+</span>
+                        <span class="stat-label" data-i18n="hero.stats.students">Сурагч</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">6</span>
+                        <span class="stat-label" data-i18n="hero.stats.coaches">Мэргэжлийн Дасгалжуулагчид</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <span data-i18n="hero.scroll">Доош гүйлгэ</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+  
+    <section id="about" class="section">
+        <div class="container">
+            <h2 data-i18n="about.title">Бидний тухай</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-i18n="about.text1">Леон Волейбол Клуб нь байгуулагдсан цагаасаа хойш хүүхдүүддээ зөвхөн волейбол заах биш, бусад талын олон чадваруудыг ухааруулахад эрмэлздэг.</p>
+                    <p data-i18n="about.text2">Сар бүр шинэ сонирхолтой хөтөлбөр зохиогддог бөгөөд үргэлж мэргэжлийн багш нарын хамт тоглож, авьяас чадвараа бүрэн хөгжүүлэх, шинэ найзууд болон хүрээлэлтэй болгох тал дээр төгс орчинг бүрдүүлж өгдөгөөрөө давуу талтай.</p>
+                    <p data-i18n="about.programs">Жишээлбэл:</p>
+                    <ul class="program-list">
+                        <li data-i18n="about.program1">Йога</li>
+                        <li data-i18n="about.program2">Ур чадварын бэлтгэл</li>
+                        <li data-i18n="about.program3">Англи хэлний сургалт</li>
+                        <li data-i18n="about.program4">зэрэг олон давуу талуудтай.</li>
+                    </ul>
+                    <p data-i18n="about.text3">Мөн сар бүр хотын төвөөс 50–60 км зайд эрүүл агаарт байрлах амралтын газар хамтдаа очж, "вакум" сургалт болон волейболын тэмцээн зохион байгуулдаг уламжлал нь биднийг хоорондоо илүү дотносуулж өгдөг.</p>
+                </div>
+                <div class="about-image">
+                   
+                    <div class="image-placeholder">
+                        <i class="fas fa-volleyball-ball"></i>
+                        <span>Багийн зураг</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <section id="players" class="section bg-light">
+        <div class="container">
+            <h2>Шигшээ баг</h2>
+            <div class="teams-tabs">
+                <button class="tab-btn active" data-team="male">Эрэгтэй баг</button>
+                <button class="tab-btn" data-team="female">Эмэгтэй баг</button>
+            </div>
+            
+            <div class="players-grid" id="male-players">
+               
+            </div>
+            
+            <div class="players-grid" id="female-players" style="display: none;">
+              
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="classes" class="section bg-light">
+        <div class="container">
+            <h2>Манай сургалтын хөтөлбөрүүд</h2>
+            <p class="section-subtitle">4 салбар бүхий ангиудаас өөрт тохирохийг сонгоорой.</p>
+            
+            <div class="classes-grid">
+                <div class="class-card">
+                    <div class="class-header">
+                        <h3>A class</h3>
+                        <span class="class-level">Глобал сургуулийн спорт заал</span>
+                    </div>
+                    <div class="class-content">
+                        <div class="class-detail">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Даваа, Мягмар гараг</span>
+                        </div>
+                        <div class="class-detail">
+                            <i class="fas fa-clock"></i>
+                            <span>2 цагийн бэлтгэл</span>
+                        </div>
+                        <div class="class-detail">
+                            <i class="fas fa-user-tie"></i>
+                            <span>Багш: Хүрлээ</span>
+                        </div>
+                        <ul class="class-features">
+                            <li>Үндсэн ур чадварыг хөгжүүлэх</li>
+                            <li>Багийн тоглолтын үндэс</li>
+                            <li>Биеийн бэлтгэл</li>
+                        </ul>
+                        <div class="class-buttons">
+                            <a href="#contact" class="btn btn-outline">Бүртгүүлэх</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="class-card">
+                    <div class="class-header">
+                        <h3>B class</h3>
+                        <span class="class-level">Сэтгэмж сургуулийн спорт заал</span>
+                    </div>
+                    <div class="class-content">
+                        <div class="class-detail">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Лхагва, Пүрэв гараг</span>
+                        </div>
+                        <div class="class-detail">
+                            <i class="fas fa-clock"></i>
+                            <span>2 цагийн бэлтгэл</span>
+                        </div>
+                        <div class="class-detail">
+                            <i class="fas fa-user-tie"></i>
+                            <span>Багш: Хүрлээ</span>
+                        </div>
+                        <ul class="class-features">
+                            <li>Нарийн техникүүд</li>
+                            <li>Тоглолтын стратеги</li>
+                            <li>Байрлал тусгай сургалт</li>
+                        </ul>
+                        <div class="class-buttons">
+                            <a href="#contact" class="btn btn-outline">Бүртгүүлэх</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="class-card">
+                    <div class="class-header">
+                        <h3>C class</h3>
+                        <span class="class-level">Чухаг спорт заал</span>
+                    </div>
+                    <div class="class-content">
+                        <div class="class-detail">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Баасан гараг</span>
+                        </div>
+                        <div class="class-detail">
+                            <i class="fas fa-clock"></i>
+                            <span>2 цагийн бэлтгэл</span>
+                        </div>
+                        <div class="class-detail">
+                            <i class="fas fa-user-tie"></i>
+                            <span>Багш: Хүрлээ</span>
+                        </div>
+                        <ul class="class-features">
+                            <li>Тэмцээний тоглолт</li>
+                            <li>Нарийн тактикууд</li>
+                            <li>Тэмцээнд бэлтгэх</li>
+                        </ul>
+                        <div class="class-buttons">
+                            <a href="#contact" class="btn btn-outline">Бүртгүүлэх</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="class-card vip">
+                    <div class="class-header">
+                        <h3>VIP Анги</h3>
+                        <span class="class-level">Улаанбаатар Их сургуулийн спорт заал</span>
+                    </div>
+                    <div class="class-content">
+                        <div class="class-detail">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>7 хоногт 4 удаа</span>
+                        </div>
+                        <div class="class-detail">
+                            <i class="fas fa-clock"></i>
+                            <span>2 цагийн бэлтгэл</span>
+                        </div>
+                        <div class="class-detail">
+                            <i class="fas fa-user-tie"></i>
+                            <span>Багш: Хүрлээ</span>
+                        </div>
+                        <ul class="class-features">
+                            <li>14-өөс доош нас</li>
+                            <li>Анхан шатны мэдлэг</li>
+                            <li>VIP дасгалжуулалт</li>
+                        </ul>
+                        <div class="class-buttons">
+                            <a href="#contact" class="btn btn-outline">Бүртгүүлэх</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Бидэнтэй холбоо барих</h2>
+            <div class="contact-content">
+                <div class="contact-methods">
+                    <a href="tel:+97612345678" class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <span>+976 8930-0249</span>
+                    </a>
+                    
+                    <a href="mailto:LeonVolleyball@gmail.com" class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <span>LeonVolleyball@gmail.com</span>
+                    </a>
+                    
+                    <div class="social-links">
+                        <h3>Биднийг дагах</h3>
+                        <div class="social-icons">
+                            <a href="https://www.facebook.com/profile.php?id=100090163445471" class="social-icon" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="https://www.instagram.com/leon_volleyball_club" class="social-icon" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="Leon Volleyball Club Logo.jpg" alt="Leon Volleyball Club Logo">
+                    <h3>Leon Volleyball Club</h3>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Нүүр</a></li>
+                        <li><a href="#about">Бидний тухай</a></li>
+                        <li><a href="#players">Тоглогчид</a></li>
+                        <li><a href="#calendar">Хуваарь</a></li>
+                        <li><a href="#contact">Холбоо барих</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; Developed by: Yuto</p>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/profile.php?id=100090163445471" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/leon_volleyball_club" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
